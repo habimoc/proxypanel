@@ -99,7 +99,7 @@ ss -ltnp 2>/dev/null | grep -E ':(80|443|8090)\b'
 echo
 echo '################ 登录信息 ################'
 if [ -n "${NEWPW:-}" ]; then
-  echo "  面板地址: https://admin.mqs.xyz  （证书申请需要 1 分钟）"
+  echo "  面板地址: https://admin.example.com  （证书申请需要 1 分钟）"
   echo "  备用地址: 用 SSH 隧道 -> http://127.0.0.1:8090"
   echo "  登录密码: $NEWPW"
 else

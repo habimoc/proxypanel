@@ -12,13 +12,13 @@ const hash = crypto.scryptSync(pw, salt, 64).toString('hex');
 const data = {
   secret: crypto.randomBytes(32).toString('hex'),
   password: { salt, hash },
-  email: 'admin@mqs.xyz',
-  panelDomain: 'admin.mqs.xyz',
+  email: 'admin@example.com',
+  panelDomain: 'admin.example.com',
   panelPort: 8090,
   routes: [
     {
       id: crypto.randomBytes(5).toString('hex'),
-      domain: 'blog.mqs.xyz',
+      domain: 'blog.example.com',
       target: '127.0.0.1:60006',
       note: '博客（frp 隧道 60006，示例）',
       https: true,

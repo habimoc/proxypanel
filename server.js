@@ -371,7 +371,7 @@ function panelPage(d, st) {
     <h3 id="mtitle">添加规则</h3>
     <form class="form" id="mf">
       <input type="hidden" id="f-id">
-      <label>域名（不含 http://）<input id="f-domain" placeholder="blog.mqs.xyz" required></label>
+      <label>域名（不含 http://）<input id="f-domain" placeholder="blog.example.com" required></label>
       <label>转发到（IP:端口 或 URL）<input id="f-target" placeholder="127.0.0.1:60006" required></label>
       <label>备注（可选）<input id="f-note" placeholder="博客 / NAS 面板…"></label>
       <label>打开时显示路径（可选）<input id="f-rootpath" placeholder="例如 /tools，留空则显示首页"></label>
